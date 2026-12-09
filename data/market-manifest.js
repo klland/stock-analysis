@@ -1,1 +1,1 @@
-window.TWSE_MARKET_MANIFEST = {"version":"2026-12-08T20:17:54.467Z","dataDate":"2026-12-08","summary":"market-data.js","history":"market-history.js","usSymbols":216,"historySeries":227};
+window.TWSE_MARKET_MANIFEST = {"version":"2026-12-09T07:49:29.580Z","dataDate":"2026-12-09","summary":"market-data.js","history":"market-history.js","usSymbols":216,"historySeries":227};
